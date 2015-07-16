@@ -8,6 +8,8 @@ TODO:
  
 1. Redesign `NormalRow` (discard current HashMap design). Prefer a `Vector` approach for speed, and for the order of item.
 
+2. Incorporate `Index` class to `FileOp` trait
+
 v0.12: 
 
 Official alpha-release. Cleaned legacy code (version 0.10 old APIs are gone). Added NLP components on top of Tinker-core. Slight performance increase. Documentation major update.
