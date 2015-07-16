@@ -1,0 +1,25 @@
+v0.13 (next release): 
+
+1. added testing for parallel module. Further integrate with Akka Flow Graph as well as iterator approach to provide flexible and easy processing integration. 
+2. Introduced `DataStruct` class (truncated version of `DataStructure`), `Index` which supports row selecting query like `5 to last` or `"SentenceColumn" to last`.
+3. Redesign the library, no more construction of algorithm classes such as `Parser`. Algorithmic components are attached to `DataContainer` as mix-in, relying on self-type to get information of the data container.
+    
+TODO:
+ 
+1. Redesign `NormalRow` (discard current HashMap design). Prefer a `Vector` approach for speed, and for the order of item.
+
+v0.12: 
+
+Official alpha-release. Cleaned legacy code (version 0.10 old APIs are gone). Added NLP components on top of Tinker-core. Slight performance increase. Documentation major update.
+
+v0.11
+
+  We are undergoing a redesign for the alpha release (finally not "pre-alpha" anymore). New design includes the elimination of module hiearchy (you can inherit them however you want), simplified linearization design, unified type system for RowIterator, incorporating Akka-Stream 1.0M4 and Akka Stream-graph.
+
+  We now define higher modules (you can extend them for customization), but when assemble the actual object, only use lower modules with actual implementations.
+
+  This version is not stable, all new modules are not ready, but old modules are still usable.
+
+v0.10 
+ 
+   first official pre-alpha release with workable APIs
