@@ -3,7 +3,8 @@ v0.13 (next release):
 1. added testing for parallel module. Further integrate with Akka Flow Graph as well as iterator approach to provide flexible and easy processing integration. 
 2. Introduced `DataStruct` class (truncated version of `DataStructure`), `Index` which supports row selecting query like `5 to last` or `"SentenceColumn" to last`.
 3. Redesign the library, no more construction of algorithm classes such as `Parser`. Algorithmic components are attached to `DataContainer` as mix-in, relying on self-type to get information of the data container.
-    
+4. Added `toTab()` and `toCSV()` for `DataContainer` class to massively improve usability. Also changed parallelism or sequential execution based on whether to pass in `core = 5` as argument.
+
 TODO:
  
 1. Redesign `NormalRow` (discard current HashMap design). Prefer a `Vector` approach for speed, and for the order of item.
