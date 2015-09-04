@@ -1,7 +1,7 @@
 v0.14 (next release):
 
 1. Adding `TypedRow` class. Everything is finally typed now.
-2. Adding `Schema`, `DataStruct`, `DataSelect` classes for easier usage.
+2. `DataStructure`'s functionality is broken down into `Schema`, `DataStruct`, `DataSelect` classes. The decision to break down `DataStructure` is to disambiguate and provide easier usage for the user.
 
 v0.13: 
 
