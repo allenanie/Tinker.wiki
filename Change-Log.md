@@ -1,7 +1,7 @@
 v0.14 (next release):
 
 1. Adding `TypedRow` class. Everything is finally typed now.
-2. In order to support `TypedRow`, Scala-Macro is introduced. When Scala-Meta is ready for production, Tinker will move on to Scala-Meta.
+2. Adding `Schema`, `DataStruct`, `DataSelect` classes for easier usage.
 
 v0.13: 
 
