@@ -1,7 +1,11 @@
-v0.14 (next release):
+v0.14:
 
-1. Adding `TypedRow` class. Everything is finally typed now.
-2. `DataStructure`'s functionality is broken down into `Schema`, `DataStruct`, `DataSelect` classes. The decision to break down `DataStructure` is to disambiguate and provide easier usage for the user.
+Tinker-core gets a total re-written:
+
+1. Adding `TypedRow` to replace `NormalRow`.
+2. Break DataStructure class (because it has confusing functionalities) down to DataSelect, DataStruct, Schema for data structure description purposes.
+3. Adding safe runtime type conversion. 
+4. Native modules that do not support updates are removed temporarily, and will be added in next release.
 
 v0.13: 
 
