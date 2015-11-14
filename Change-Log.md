@@ -1,3 +1,9 @@
+v0.15 (in development):
+
+Tinker-file gets an update. Instead of relying on crude `Scala.io` combined with Java NIO (people are fighting over here anyway: https://github.com/scala/slip/issues/19), we opt to use Better-files which is a thin wrapper around Java NIO.
+
+We will also build an update on file processing.
+
 v0.14:
 
 Tinker-core gets a total re-written:
