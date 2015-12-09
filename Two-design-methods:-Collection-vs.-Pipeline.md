@@ -6,4 +6,4 @@ The design principle under Collection is simple. Programmers have defined such s
 
 However, the problem this approach could lead to is obvious: different implementations would lead to different runtime efficiency on different methods. Methods defined in parent class (i.e., `Seq`) will never be able to have the performance their children could have (i.e., `Vector`). This has been explained with great detail in Daniel Spiewak's post: https://gist.github.com/djspiewak/2ae2570c8856037a7738. He also pointed out other problems with traditional Collection design.
 
-There is another school of thought, I call it `Pipeline`, but in fact it could be more aptly called `Source-Flow-Sink` philosophy. Collections mostly deal with static data. Data are read in once and stay in memory. We call methods that are defined ON 
+There is another school of thought, I call it `Pipeline`, but in fact it could be more aptly called `Source-Flow-Sink` philosophy. Collections mostly deal with static data. Data are read in once and stay in memory.
